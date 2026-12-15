@@ -170,7 +170,7 @@ col_play.button("▶ Έναρξη", on_click=on_play, disabled=ss.playing, type=
 col_pause.button("⏸ Παύση", on_click=on_pause, disabled=not ss.playing, width="stretch")
 show_actual = st.sidebar.toggle("Εμφάνιση των πραγματικών τιμών", value=False,
                                 help="Δείχνει τι έγινε τελικά, για να κρίνουμε την πρόβλεψη.")
-st.sidebar.caption("Θέμα (φωτεινό/σκούρο): μενού ⋮ πάνω δεξιά → Settings.")
+# st.sidebar.caption("Θέμα (φωτεινό/σκούρο): μενού ⋮ πάνω δεξιά → Settings.")
 
 
 # ---------------------------------------------------------------- επισκόπηση
