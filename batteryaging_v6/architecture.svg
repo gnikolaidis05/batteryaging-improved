@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="470" viewBox="0 0 1100 470" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a5568"/>
+    </marker>
+    <marker id="arrowG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0aac23"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="470" fill="#ffffff"/>
+  <text x="550" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#1a202c">Battery Aging Digital Twin: αρχιτεκτονική</text>
+
+  <!-- ζώνες -->
+  <rect x="20" y="55" width="220" height="300" rx="12" fill="#f4f7fb" stroke="#cbd5e0"/>
+  <text x="130" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5568">ΦΥΣΙΚΟΣ ΚΟΣΜΟΣ</text>
+  <rect x="280" y="55" width="800" height="300" rx="12" fill="#f8f5ff" stroke="#d6ccf5"/>
+  <text x="680" y="78" text-anchor="middle" font-size="13" font-weight="700" fill="#4a5568">ΨΗΦΙΑΚΟΣ ΚΟΣΜΟΣ (εφαρμογή Streamlit)</text>
+
+  <!-- φυσική μπαταρία -->
+  <rect x="40" y="110" width="180" height="120" rx="10" fill="#ffffff" stroke="#257de0" stroke-width="2"/>
+  <text x="130" y="140" text-anchor="middle" font-size="15" font-weight="700" fill="#1a202c">Μπαταρία 18650</text>
+  <text x="130" y="162" text-anchor="middle" font-size="12" fill="#4a5568">NASA dataset,</text>
+  <text x="130" y="178" text-anchor="middle" font-size="12" fill="#4a5568">επανάληψη κύκλο</text>
+  <text x="130" y="194" text-anchor="middle" font-size="12" fill="#4a5568">προς κύκλο</text>
+  <text x="130" y="216" text-anchor="middle" font-size="11" fill="#718096">(στην πράξη: BMS / CAN)</text>
+
+  <!-- ροή δεδομένων -->
+  <rect x="300" y="110" width="170" height="120" rx="10" fill="#ffffff" stroke="#718096" stroke-width="1.5"/>
+  <text x="385" y="140" text-anchor="middle" font-size="15" font-weight="700" fill="#1a202c">Δεδομένα</text>
+  <text x="385" y="162" text-anchor="middle" font-size="12" fill="#4a5568">χωρητικότητα</text>
+  <text x="385" y="178" text-anchor="middle" font-size="12" fill="#4a5568">Re, Rct</text>
+  <text x="385" y="194" text-anchor="middle" font-size="12" fill="#4a5568">θερμοκρασία</text>
+  <text x="385" y="216" text-anchor="middle" font-size="11" fill="#718096">καθαρισμός (data.py)</text>
+
+  <!-- μοντέλα -->
+  <rect x="500" y="95" width="200" height="150" rx="10" fill="#ffffff" stroke="#6a4ce2" stroke-width="2"/>
+  <text x="600" y="122" text-anchor="middle" font-size="15" font-weight="700" fill="#1a202c">Μοντέλα</text>
+  <text x="600" y="146" text-anchor="middle" font-size="12" fill="#4a5568">Random Forest + Ridge</text>
+  <text x="600" y="162" text-anchor="middle" font-size="11" fill="#718096">(γνώση από άλλες μπαταρίες)</text>
+  <text x="600" y="186" text-anchor="middle" font-size="12" fill="#4a5568">Particle filter</text>
+  <text x="600" y="202" text-anchor="middle" font-size="11" fill="#718096">a·e^(bk) + c·e^(dk)</text>
+  <text x="600" y="218" text-anchor="middle" font-size="11" fill="#6a4ce2" font-weight="700">online ενημέρωση ανά κύκλο</text>
+
+  <!-- εκτιμήσεις -->
+  <rect x="730" y="110" width="160" height="120" rx="10" fill="#ffffff" stroke="#f47230" stroke-width="2"/>
+  <text x="810" y="140" text-anchor="middle" font-size="15" font-weight="700" fill="#1a202c">Κατάσταση</text>
+  <text x="810" y="162" text-anchor="middle" font-size="12" fill="#4a5568">SoH, RUL</text>
+  <text x="810" y="178" text-anchor="middle" font-size="12" fill="#4a5568">εύρος 80%</text>
+  <text x="810" y="194" text-anchor="middle" font-size="12" fill="#4a5568">ειδοποιήσεις</text>
+  <text x="810" y="216" text-anchor="middle" font-size="11" fill="#718096">OK / WARNING / CRITICAL</text>
+
+  <!-- αποφάσεις -->
+  <rect x="915" y="110" width="150" height="120" rx="10" fill="#ffffff" stroke="#0aac23" stroke-width="2"/>
+  <text x="990" y="140" text-anchor="middle" font-size="15" font-weight="700" fill="#1a202c">Αποφάσεις</text>
+  <text x="990" y="162" text-anchor="middle" font-size="12" fill="#4a5568">BMS: C-rate</text>
+  <text x="990" y="178" text-anchor="middle" font-size="12" fill="#4a5568">σενάρια what-if</text>
+  <text x="990" y="194" text-anchor="middle" font-size="12" fill="#4a5568">(θερμοκρασία,</text>
+  <text x="990" y="210" text-anchor="middle" font-size="12" fill="#4a5568">C-rate)</text>
+
+  <!-- βέλη κύριας ροής -->
+  <line x1="220" y1="170" x2="296" y2="170" stroke="#4a5568" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="258" y="160" text-anchor="middle" font-size="11" fill="#4a5568">αυτόματα</text>
+  <line x1="470" y1="170" x2="496" y2="170" stroke="#4a5568" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="700" y1="170" x2="726" y2="170" stroke="#4a5568" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="890" y1="170" x2="911" y2="170" stroke="#4a5568" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- ανάδραση στο μοντέλο -->
+  <path d="M990,230 L990,290 L600,290 L600,249" fill="none" stroke="#0aac23" stroke-width="2.5" marker-end="url(#arrowG)"/>
+  <text x="612" y="281" text-anchor="start" font-size="12" font-weight="700" fill="#0aac23">ανάδραση: η απόφαση περνά στην πρόβλεψη («+Χ κύκλοι ζωής»)</text>
+
+  <!-- ανάδραση στη φυσική μπαταρία (μελλοντική) -->
+  <path d="M1040,230 L1040,330 L130,330 L130,234" fill="none" stroke="#0aac23" stroke-width="2" stroke-dasharray="7,6" marker-end="url(#arrowG)"/>
+  <text x="585" y="322" text-anchor="middle" font-size="12" fill="#0aac23">σε πραγματικό σύστημα: εντολή φόρτισης στο BMS (εδώ προσομοιώνεται)</text>
+
+  <!-- υπόμνημα -->
+  <text x="20" y="390" font-size="13" font-weight="700" fill="#1a202c">Επίπεδα (Kritzinger et al. 2018)</text>
+  <text x="20" y="412" font-size="12" fill="#4a5568">Digital model: καμία αυτόματη ροή · Digital shadow: αυτόματα μόνο φυσικό → ψηφιακό · Digital twin: αυτόματα και προς τις δύο κατευθύνσεις.</text>
+  <text x="20" y="432" font-size="12" fill="#4a5568">Εδώ: φυσικό → ψηφιακό αυτόματα (συνεχής γραμμή), ψηφιακό → φυσικό ως απόφαση που δοκιμάζεται στο μοντέλο (πράσινη γραμμή).</text>
+  <text x="20" y="452" font-size="12" fill="#4a5568">Η διακεκομμένη γραμμή είναι το βήμα που λείπει για πλήρες twin: σύνδεση με πραγματικό BMS.</text>
+</svg>
